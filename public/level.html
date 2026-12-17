@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Misi Level — NirKabel Quest</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;700&family=Press+Start+2P&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="header-utama">
+    <div class="header-isi">
+      <div class="judul-situs">
+        <img src="img/router.svg" alt="Logo NirKabel Quest" width="40" height="40" class="ikon-pixel">
+        <div>
+          <h1 id="judul-level">Memuat Level...</h1>
+          <p id="ringkasan-level" class="deskripsi-situs"></p>
+        </div>
+      </div>
+
+      <div class="bar-pemain">
+        <span id="indikator-level" class="lencana-stat">Level - dari 8</span>
+        <a href="index.html" class="tombol tombol-sekunder tombol-kecil">Kembali ke Peta</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="wadah">
+    <div id="pesan-terkunci" class="bagian-level tersembunyi">
+      <h2>Level Terkunci</h2>
+      <p>Selesaikan kuis pada level sebelumnya terlebih dahulu (minimal nilai 70) untuk membuka level ini.</p>
+      <a href="index.html" class="tombol">Kembali ke Peta Level</a>
+    </div>
+
+    <div id="konten-level">
+      <nav class="nav-bagian" aria-label="Navigasi bagian level">
+        <a href="#bagian-materi" class="tombol tombol-sekunder tombol-kecil">1. Materi</a>
+        <a href="#bagian-video" class="tombol tombol-sekunder tombol-kecil">2. Video</a>
+        <a href="#bagian-simulasi" class="tombol tombol-sekunder tombol-kecil">3. Simulasi</a>
+        <a href="#bagian-kuis" class="tombol tombol-sekunder tombol-kecil">4. Kuis</a>
+      </nav>
+
+      <section id="bagian-materi" class="bagian-level">
+        <h2>1. Materi Singkat</h2>
+        <div id="wadah-materi"></div>
+        <div id="wadah-istilah" class="kotak-istilah"></div>
+      </section>
+
+      <section id="bagian-video" class="bagian-level">
+        <h2>2. Video Pembelajaran</h2>
+        <div id="wadah-video"></div>
+      </section>
+
+      <section id="bagian-simulasi" class="bagian-level">
+        <h2>3. Simulasi Interaktif</h2>
+        <p id="petunjuk-simulasi" class="petunjuk-sim"></p>
+        <div id="wadah-simulasi" class="wadah-simulasi"></div>
+        <button id="tombol-ulangi-sim" type="button" class="tombol tombol-sekunder tombol-kecil">Ulangi Simulasi</button>
+      </section>
+
+      <section id="bagian-kuis" class="bagian-level">
+        <h2>4. Kuis Evaluasi</h2>
+        <div id="wadah-kuis"></div>
+      </section>
+    </div>
+  </main>
+
+  <script src="js/simulasi.js"></script>
+  <script src="js/level.js"></script>
+</body>
+</html>

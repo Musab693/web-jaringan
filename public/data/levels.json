@@ -1,0 +1,771 @@
+[
+  {
+    "id": 1,
+    "judul": "Pengenalan Jaringan Nirkabel",
+    "tingkat": "Mudah",
+    "ringkasan": "Setelah level ini, kamu bisa menjelaskan pengertian jaringan nirkabel, membedakannya dengan kabel, serta menyebutkan contoh dan kelebihan kekurangannya.",
+    "materi": [
+      {
+        "sub": "Pengertian Wireless Network",
+        "isi": "Jaringan nirkabel (wireless network) adalah jaringan komputer yang menghubungkan perangkat tanpa kabel fisik. Data dikirim melalui udara memakai gelombang radio. Teknologi ini memungkinkan perangkat mengakses jaringan lokal maupun internet selama masih dalam jangkauan sinyal."
+      },
+      {
+        "sub": "Kabel vs Nirkabel",
+        "isi": "Jaringan kabel memakai kabel tembaga (UTP) atau serat optik sehingga koneksinya stabil dan tidak terhalang dinding. Sebaliknya, jaringan nirkabel lebih praktis karena tidak butuh tarikan kabel ke tiap perangkat. Namun, kestabilan sinyal nirkabel dapat menurun saat jarak terlalu jauh atau terhalang tembok tebal."
+      },
+      {
+        "sub": "Contoh Teknologi Nirkabel",
+        "isi": "WiFi (WLAN) dipakai di sekolah dan rumah untuk menghubungkan laptop dan HP ke Access Point. Bluetooth dipakai untuk jarak dekat seperti menghubungkan earphone atau mengirim file. Sementara itu, jaringan seluler (4G/5G) melayani komunikasi nirkabel jarak jauh."
+      },
+      {
+        "sub": "Kelebihan & Kekurangan",
+        "isi": "Kelebihan nirkabel adalah mobilitas tinggi, instalasi cepat tanpa membobok tembok, dan mudah menambah perangkat baru. Kekurangannya adalah lebih rentan gangguan sinyal (interferensi) dan risiko keamanan jika tidak dilindungi kata sandi yang kuat."
+      }
+    ],
+    "istilah": [
+      { "kata": "WLAN", "arti": "Wireless Local Area Network, yaitu jaringan area lokal yang memakai gelombang radio tanpa kabel." },
+      { "kata": "Wireless", "arti": "Komunikasi atau koneksi jaringan yang berlangsung tanpa menggunakan kabel fisik." },
+      { "kata": "Access Point", "arti": "Perangkat pemancar sinyal WiFi yang menghubungkan perangkat klien ke jaringan kabel." },
+      { "kata": "Mobilitas", "arti": "Kemudahan pengguna berpindah tempat dengan perangkat sambil tetap terhubung ke jaringan." },
+      { "kata": "Bluetooth", "arti": "Teknologi nirkabel jarak dekat untuk menghubungkan aksesori atau bertukar data." }
+    ],
+    "video": {
+      "id": "6fvAxf-lIIE",
+      "judul": "Jaringan Wireless"
+    },
+    "simulasi": "kabelVsNirkabel",
+    "petunjukSimulasi": "Pilih Mode Kabel atau Nirkabel, lalu geser jarak perangkat dari Router untuk melihat perbedaan kestabilan, jangkauan gelombang, dan aliran paket data.",
+    "kuis": [
+      {
+        "tanya": "Media apa yang digunakan jaringan nirkabel untuk mengirimkan data antar perangkat?",
+        "pilihan": [
+          "Kabel UTP kategori 6",
+          "Gelombang radio melalui udara",
+          "Kabel serat optik bawah tanah",
+          "Kabel koaksial televisi"
+        ],
+        "benar": 1,
+        "bahas": "Jaringan nirkabel tidak memakai kabel fisik, melainkan mengirimkan data melalui udara menggunakan gelombang radio."
+      },
+      {
+        "tanya": "Manakah contoh teknologi nirkabel jarak dekat untuk menghubungkan earphone ke HP?",
+        "pilihan": [
+          "Bluetooth",
+          "Serat optik",
+          "Kabel LAN UTP",
+          "Switch 24 port"
+        ],
+        "benar": 0,
+        "bahas": "Bluetooth dirancang untuk koneksi nirkabel jarak dekat, seperti menghubungkan earphone atau speaker ke HP."
+      },
+      {
+        "tanya": "Apa kelebihan utama jaringan nirkabel dibandingkan jaringan kabel?",
+        "pilihan": [
+          "Tidak pernah mengalami gangguan sinyal",
+          "Selalu lebih cepat dari kabel serat optik",
+          "Mendukung mobilitas tinggi tanpa terikat panjang kabel",
+          "Tidak membutuhkan daya listrik"
+        ],
+        "benar": 2,
+        "bahas": "Keunggulan utama nirkabel adalah mobilitas: pengguna bisa berpindah tempat selama masih berada dalam jangkauan sinyal."
+      },
+      {
+        "tanya": "Mengapa jaringan kabel umumnya lebih stabil daripada jaringan WLAN?",
+        "pilihan": [
+          "Karena kabel tidak membutuhkan perangkat router",
+          "Karena jaringan kabel hanya bisa dipakai satu komputer",
+          "Karena sinyal kabel berjalan lebih lambat",
+          "Karena sinyal di dalam kabel terlindungi dari halangan dinding dan gangguan udara"
+        ],
+        "benar": 3,
+        "bahas": "Sinyal pada kabel terisolasi di dalam penghantar sehingga tidak mudah terhalang tembok atau terganggu sinyal udara lain."
+      },
+      {
+        "tanya": "Apa kekurangan jaringan nirkabel yang perlu diwaspadai oleh teknisi TKJ?",
+        "pilihan": [
+          "Membutuhkan banyak kabel di lantai",
+          "Tidak bisa dipakai oleh HP",
+          "Rentan interferensi dan penyadapan jika tidak diamankan",
+          "Hanya bisa menghubungkan satu perangkat saja"
+        ],
+        "benar": 2,
+        "bahas": "Karena sinyal menyebar di udara terbuka, jaringan nirkabel lebih rentan terhadap interferensi dan akses tidak sah tanpa pengamanan."
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "judul": "Gelombang Radio & Frekuensi",
+    "tingkat": "Mudah",
+    "ringkasan": "Setelah level ini, kamu bisa menjelaskan sifat gelombang elektromagnetik, frekuensi, amplitudo, serta perbandingan pita 2,4 GHz dan 5 GHz.",
+    "materi": [
+      {
+        "sub": "Gelombang Elektromagnetik",
+        "isi": "WiFi membawa data dalam bentuk gelombang radio, yaitu bagian dari spektrum gelombang elektromagnetik yang merambat di udara. Gelombang ini naik turun secara teratur membentuk pola kurva sinus. Karena dapat merambat di ruang bebas, data bisa sampai ke perangkat tanpa kabel."
+      },
+      {
+        "sub": "Frekuensi, Panjang Gelombang & Amplitudo",
+        "isi": "Frekuensi adalah jumlah siklus gelombang dalam satu detik dengan satuan Hertz (Hz). Panjang gelombang adalah jarak antar dua puncak berurutan; semakin tinggi frekuensi, semakin pendek panjang gelombangnya. Amplitudo adalah tinggi puncak gelombang dari garis tengah yang mencerminkan kekuatan sinyal."
+      },
+      {
+        "sub": "Pita Frekuensi 2,4 GHz vs 5 GHz",
+        "isi": "WiFi umumnya bekerja pada dua band (pita frekuensi), yaitu 2,4 GHz dan 5 GHz. Pita 2,4 GHz punya gelombang lebih panjang sehingga jangkauannya luas dan lebih tahan menembus dinding, namun kecepatannya lebih rendah. Sebaliknya, pita 5 GHz punya gelombang lebih rapat, kecepatan lebih tinggi, tetapi jangkauannya lebih pendek."
+      }
+    ],
+    "istilah": [
+      { "kata": "Hertz", "arti": "Satuan ukur frekuensi yang menunjukkan jumlah getaran gelombang dalam satu detik." },
+      { "kata": "Frekuensi", "arti": "Banyaknya siklus gelombang radio yang terjadi setiap detik (1 GHz = 1 miliar Hz)." },
+      { "kata": "Amplitudo", "arti": "Tinggi simpangan gelombang dari garis tengah yang menggambarkan kuat daya sinyal." },
+      { "kata": "Band", "arti": "Rentang atau pita frekuensi tertentu yang dipakai komunikasi WiFi, seperti 2,4 GHz dan 5 GHz." },
+      { "kata": "Spektrum", "arti": "Keseluruhan rentang frekuensi gelombang elektromagnetik dari frekuensi rendah hingga sangat tinggi." }
+    ],
+    "video": {
+      "id": "x1x71WPgy8I",
+      "judul": "Getaran dan Gelombang | IPA | SayaBisa"
+    },
+    "simulasi": "gelombang",
+    "petunjukSimulasi": "Geser slider Frekuensi dan Amplitudo untuk melihat gelombang bergerak berubah bentuk, lalu amati perbandingan jangkauan 2,4 GHz vs 5 GHz di panel bawah.",
+    "kuis": [
+      {
+        "tanya": "Satuan apa yang digunakan untuk mengukur frekuensi gelombang radio?",
+        "pilihan": [
+          "Meter (m)",
+          "Hertz (Hz)",
+          "Volt (V)",
+          "Byte (B)"
+        ],
+        "benar": 1,
+        "bahas": "Frekuensi diukur dalam satuan Hertz (Hz), yang menunjukkan jumlah getaran gelombang per detik."
+      },
+      {
+        "tanya": "Apa yang terjadi pada panjang gelombang jika frekuensi dinaikkan?",
+        "pilihan": [
+          "Panjang gelombang menjadi lebih pendek dan rapat",
+          "Panjang gelombang menjadi lebih panjang",
+          "Panjang gelombang selalu tetap",
+          "Gelombang berhenti merambat"
+        ],
+        "benar": 0,
+        "bahas": "Frekuensi dan panjang gelombang berbanding terbalik: semakin tinggi frekuensi, semakin pendek panjang gelombangnya."
+      },
+      {
+        "tanya": "Pada gambar gelombang sinus, bagian manakah yang disebut amplitudo?",
+        "pilihan": [
+          "Warna garis gelombang",
+          "Jumlah gelombang dalam satu menit",
+          "Lebar layar monitor",
+          "Tinggi puncak gelombang dari garis tengah"
+        ],
+        "benar": 3,
+        "bahas": "Amplitudo adalah simpangan maksimum (tinggi puncak) gelombang dari garis kesetimbangan."
+      },
+      {
+        "tanya": "Mengapa pita 2,4 GHz sering dipilih untuk ruangan yang banyak sekat tembok?",
+        "pilihan": [
+          "Karena tidak memakai gelombang radio",
+          "Karena 2,4 GHz punya jangkauan lebih luas dan lebih baik menembus halangan",
+          "Karena 2,4 GHz selalu lebih cepat dari 5 GHz",
+          "Karena 2,4 GHz tidak bisa dipakai di luar ruangan"
+        ],
+        "benar": 1,
+        "bahas": "Gelombang 2,4 GHz berfrekuensi lebih rendah sehingga lebih tahan terhadap redaman dinding dan menjangkau area lebih luas."
+      },
+      {
+        "tanya": "Kapan sebaiknya siswa menghubungkan laptop ke band WiFi 5 GHz?",
+        "pilihan": [
+          "Saat berada di dekat router dan butuh kecepatan tinggi",
+          "Saat berada di lantai berbeda yang terhalang banyak beton",
+          "Saat jarak ke router sangat jauh di luar gedung",
+          "Saat perangkat hanya mendukung kabel LAN"
+        ],
+        "benar": 0,
+        "bahas": "Band 5 GHz unggul dalam kecepatan data dan minim gangguan bila jaraknya dekat dengan router tanpa banyak penghalang."
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "judul": "Standar IEEE 802.11",
+    "tingkat": "Mudah–Sedang",
+    "ringkasan": "Setelah level ini, kamu bisa membedakan standar IEEE 802.11 a/b/g/n/ac/ax beserta pita frekuensi, kecepatan, dan kompatibilitasnya.",
+    "materi": [
+      {
+        "sub": "Apa Itu IEEE 802.11?",
+        "isi": "IEEE adalah organisasi internasional yang menyusun standar teknis agar perangkat dari berbagai merek dapat saling terhubung. Untuk jaringan WiFi, IEEE menetapkan keluarga standar bernomor 802.11. Tanpa standar ini, laptop merek tertentu belum tentu bisa tersambung ke Access Point merek lain."
+      },
+      {
+        "sub": "Standar a/b/g/n/ac/ax (WiFi 4/5/6)",
+        "isi": "Generasi awal terdiri dari 802.11b (2,4 GHz, maks 11 Mbps), 802.11a (5 GHz, maks 54 Mbps), dan 802.11g (2,4 GHz, maks 54 Mbps). Generasi berikutnya adalah 802.11n atau WiFi 4 (2,4 & 5 GHz, hingga sekitar 600 Mbps) dan 802.11ac atau WiFi 5 (5 GHz, multi-gigabit). Terbaru yang populer adalah 802.11ax atau WiFi 6 (2,4 & 5 GHz) yang jauh lebih efisien saat banyak perangkat terhubung."
+      },
+      {
+        "sub": "Kompatibilitas Antar Standar",
+        "isi": "Perangkat WiFi baru umumnya mendukung kompatibilitas mundur (backward compatible) dengan standar lama di pita frekuensi yang sama. Namun, kecepatan transfer data (throughput) yang didapat akan mengikuti standar perangkat yang paling rendah. Misalnya, laptop WiFi 6 yang terhubung ke router 802.11g tetap berjalan pada batas kecepatan 802.11g."
+      }
+    ],
+    "istilah": [
+      { "kata": "IEEE", "arti": "Organisasi insinyur internasional yang menetapkan berbagai standar teknologi komunikasi dan jaringan." },
+      { "kata": "802.11", "arti": "Keluarga standar teknis resmi untuk jaringan lokal nirkabel (WLAN/WiFi)." },
+      { "kata": "Throughput", "arti": "Kecepatan nyata pengiriman data yang berhasil melewati jaringan dalam satuan waktu." },
+      { "kata": "WiFi 6", "arti": "Nama ringkas untuk standar IEEE 802.11ax yang cepat dan efisien untuk banyak perangkat sekaligus." },
+      { "kata": "Dual-Band", "arti": "Kemampuan perangkat bekerja di dua pita frekuensi sekaligus, yaitu 2,4 GHz dan 5 GHz." }
+    ],
+    "video": {
+      "id": "x7IQ2KZgh9A",
+      "judul": "Mr Long Computer Terms | What is 802.11?"
+    },
+    "simulasi": "standarWifi",
+    "petunjukSimulasi": "Pilih standar 802.11 untuk mengamati perubahan bar kecepatan, jangkauan, dan kepadatan paket data yang mengalir, lalu selesaikan tantangannya.",
+    "kuis": [
+      {
+        "tanya": "Standar IEEE berapakah yang dikenal dengan sebutan WiFi 5?",
+        "pilihan": [
+          "802.11b",
+          "802.11g",
+          "802.11ac",
+          "802.11ax"
+        ],
+        "benar": 2,
+        "bahas": "Penamaan ringkas WiFi menetapkan 802.11n sebagai WiFi 4, 802.11ac sebagai WiFi 5, dan 802.11ax sebagai WiFi 6."
+      },
+      {
+        "tanya": "Apa fungsi utama organisasi IEEE membuat standar 802.11?",
+        "pilihan": [
+          "Agar perangkat WiFi dari berbagai merek bisa saling terhubung",
+          "Agar harga kabel UTP menjadi lebih mahal",
+          "Agar komputer tidak memerlukan sistem operasi",
+          "Agar semua sinyal radio diblokir"
+        ],
+        "benar": 0,
+        "bahas": "Standar 802.11 memastikan interoperabilitas sehingga perangkat klien dan router berbeda merek tetap kompatibel."
+      },
+      {
+        "tanya": "Jika laptop WiFi 6 terhubung ke router lama yang hanya mendukung 802.11g, apa yang terjadi?",
+        "pilihan": [
+          "Koneksi tetap berjalan dengan kecepatan mengikuti batas standar terendah (802.11g)",
+          "Laptop langsung rusak perangkat kerasnya",
+          "Kecepatan otomatis naik menjadi kecepatan WiFi 6",
+          "Router otomatis berubah menjadi jaringan kabel"
+        ],
+        "benar": 0,
+        "bahas": "Berkat kompatibilitas mundur, koneksi tetap bisa terjadi dengan kecepatan mengikuti kemampuan terendah."
+      },
+      {
+        "tanya": "Standar manakah yang pertama kali membawa dukungan dual-band (2,4 GHz dan 5 GHz) secara populer dengan nama WiFi 4?",
+        "pilihan": [
+          "802.11a",
+          "802.11n",
+          "802.11b",
+          "802.11g"
+        ],
+        "benar": 1,
+        "bahas": "IEEE 802.11n (WiFi 4) mendukung teknologi MIMO dan dapat bekerja pada pita 2,4 GHz maupun 5 GHz."
+      },
+      {
+        "tanya": "Sebuah aula sekolah menampung 40 laptop sekaligus. Standar manakah yang paling efisien menangani banyak perangkat bersamaan?",
+        "pilihan": [
+          "802.11b",
+          "802.11g",
+          "802.11a",
+          "802.11ax (WiFi 6)"
+        ],
+        "benar": 3,
+        "bahas": "IEEE 802.11ax (WiFi 6) dirancang agar tetap efisien dan responsif saat banyak klien aktif bersamaan."
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "judul": "Perangkat Jaringan Nirkabel",
+    "tingkat": "Sedang",
+    "ringkasan": "Setelah level ini, kamu bisa mengenali fungsi Access Point, Wireless Router, Wireless NIC, dan Antena dalam membangun jaringan nirkabel.",
+    "materi": [
+      {
+        "sub": "Access Point (AP)",
+        "isi": "Access Point (AP) adalah perangkat pemancar sinyal WiFi yang menghubungkan klien nirkabel ke jaringan kabel LAN. Pada gedung sekolah yang luas, beberapa AP dipasang di tiap koridor atau kelas dan dihubungkan ke switch pusat. Jika jumlah AP banyak, pengelolaannya dapat dipusatkan memakai Wireless Controller."
+      },
+      {
+        "sub": "Router Wireless",
+        "isi": "Wireless Router adalah perangkat gabungan yang menjalankan fungsi router sekaligus Access Point dalam satu unit. Perangkat ini mengarahkan lalu lintas data antara jaringan lokal dan internet serta membagikan alamat IP otomatis. Di rumah atau ruang praktik kecil, satu Wireless Router biasanya sudah mencukupi."
+      },
+      {
+        "sub": "Wireless NIC / Adapter",
+        "isi": "Wireless NIC (Network Interface Card) atau adapter WiFi adalah komponen pada perangkat klien agar bisa menangkap dan mengirim sinyal WiFi. Pada laptop dan HP komponen ini sudah terpasang di dalam, sedangkan pada PC desktop bisa dipasang lewat slot PCIe atau USB. Tanpa Wireless NIC, komputer hanya bisa terhubung memakai kabel."
+      },
+      {
+        "sub": "Antena",
+        "isi": "Antena bertugas mengubah sinyal listrik dari pemancar menjadi gelombang radio ke udara dan sebaliknya saat menerima sinyal. Bentuk dan ukuran antena memengaruhi arah serta kekuatan jangkauan sinyal. Penempatan posisi antena yang tepat sangat membantu kestabilan koneksi."
+      }
+    ],
+    "istilah": [
+      { "kata": "AP", "arti": "Access Point, perangkat pemancar WiFi yang menjembatani klien nirkabel ke jaringan kabel." },
+      { "kata": "Router", "arti": "Perangkat jaringan yang mengarahkan paket data antar jaringan, misalnya dari LAN ke internet." },
+      { "kata": "NIC", "arti": "Network Interface Card, kartu atau modul jaringan pada komputer agar dapat terhubung ke jaringan." },
+      { "kata": "Antena", "arti": "Komponen fisik pemancar dan penangkap gelombang elektromagnetik ke udara." },
+      { "kata": "Controller", "arti": "Sistem pusat untuk mengatur dan memantau banyak Access Point secara bersamaan." }
+    ],
+    "video": {
+      "id": "IhAmT_a73BY",
+      "judul": "Jenis PERANGKAT JARINGAN KOMPUTER Yang Perlu Anda Ketahui"
+    },
+    "simulasi": "rakitJaringan",
+    "petunjukSimulasi": "Pilih perangkat lalu klik slot tujuan yang sesuai; perhatikan garis koneksi, LED, dan aliran paket saat benar atau efek goyang saat salah.",
+    "kuis": [
+      {
+        "tanya": "Perangkat manakah yang dipasang di dalam PC desktop agar bisa menangkap sinyal WiFi?",
+        "pilihan": [
+          "Wireless NIC / Adapter WiFi",
+          "Wireless Controller",
+          "Modem serat optik",
+          "Switch layer 2"
+        ],
+        "benar": 0,
+        "bahas": "Wireless NIC (adapter WiFi) adalah antarmuka jaringan nirkabel pada komputer atau laptop untuk terhubung ke WiFi."
+      },
+      {
+        "tanya": "Apa fungsi utama Access Point dalam jaringan sekolah?",
+        "pilihan": [
+          "Menyimpan data absensi siswa",
+          "Menjembatani klien nirkabel agar terhubung ke jaringan kabel LAN",
+          "Menggantikan kabel listrik di ruang kelas",
+          "Memblokir semua sinyal radio di udara"
+        ],
+        "benar": 1,
+        "bahas": "Access Point mengubah sinyal jaringan kabel LAN menjadi sinyal WiFi sehingga perangkat nirkabel bisa terhubung."
+      },
+      {
+        "tanya": "Mengapa Wireless Router di rumah biasanya sudah cukup tanpa membeli Access Point terpisah?",
+        "pilihan": [
+          "Karena tidak memakai antena",
+          "Karena hanya bekerja lewat Bluetooth",
+          "Karena sudah menggabungkan fungsi router sekaligus Access Point di dalamnya",
+          "Karena tidak memerlukan listrik"
+        ],
+        "benar": 2,
+        "bahas": "Wireless Router rumahan merupakan perangkat terpadu yang menggabungkan fungsi router, switch kecil, dan Access Point."
+      },
+      {
+        "tanya": "Jika kampus memiliki 30 Access Point di berbagai gedung, alat apa yang memudahkan teknisi mengaturnya secara terpusat?",
+        "pilihan": [
+          "Kabel crossover",
+          "Wireless Controller",
+          "Repeater mini",
+          "USB hub"
+        ],
+        "benar": 1,
+        "bahas": "Wireless Controller memungkinkan teknisi mengelola konfigurasi banyak Access Point sekaligus dari satu pusat kontrol."
+      },
+      {
+        "tanya": "Bagian perangkat keras manakah yang secara langsung memancarkan dan menangkap gelombang radio ke udara?",
+        "pilihan": [
+          "Harddisk",
+          "RAM",
+          "Power supply",
+          "Antena"
+        ],
+        "benar": 3,
+        "bahas": "Antena mengubah sinyal listrik dari pemancar menjadi gelombang radio di udara, dan sebaliknya saat menerima sinyal."
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "judul": "Mode & Topologi Nirkabel",
+    "tingkat": "Sedang",
+    "ringkasan": "Setelah level ini, kamu bisa membedakan mode ad-hoc, infrastructure, bridge, repeater, mesh, dan cara kerja roaming.",
+    "materi": [
+      {
+        "sub": "Ad-Hoc vs Infrastructure",
+        "isi": "Mode Ad-Hoc (IBSS) menghubungkan perangkat secara langsung tanpa perantara Access Point, cocok untuk berbagi file sementara. Sebaliknya, mode Infrastructure memakai Access Point sebagai pusat lalu lintas data. Satu Access Point membentuk jaringan BSS, sedangkan gabungan beberapa AP dengan nama jaringan sama membentuk ESS."
+      },
+      {
+        "sub": "Mode AP, Client, Bridge & Repeater",
+        "isi": "Pada mode AP, perangkat menjadi pemancar utama WiFi; pada mode Client, perangkat hanya menerima sinyal WiFi untuk disalurkan ke port kabel. Mode Wireless Bridge menyambungkan dua jaringan kabel yang terpisah jarak (misalnya dua gedung) lewat gelombang radio. Mode Repeater menangkap sinyal lemah lalu memancarkannya kembali, walau sering menurunkan kecepatan."
+      },
+      {
+        "sub": "Mesh dan Roaming",
+        "isi": "Sistem Mesh WiFi memakai beberapa node pintar yang saling terhubung dengan satu nama WiFi untuk menjangkau ruangan luas atau bertingkat. Saat pengguna bergerak menjauhi satu AP menuju AP lain di jaringan ESS atau Mesh, perangkat berpindah otomatis tanpa memutus koneksi. Proses perpindahan koneksi otomatis antar AP ini disebut roaming."
+      }
+    ],
+    "istilah": [
+      { "kata": "IBSS", "arti": "Independent Basic Service Set, yaitu topologi ad-hoc antar perangkat langsung tanpa Access Point." },
+      { "kata": "BSS", "arti": "Basic Service Set, yaitu jaringan nirkabel yang dilayani oleh satu Access Point." },
+      { "kata": "ESS", "arti": "Extended Service Set, yaitu gabungan beberapa BSS/Access Point dengan satu SSID yang sama." },
+      { "kata": "Repeater", "arti": "Perangkat atau mode kerja untuk menangkap sinyal WiFi dan memancarkannya ulang agar jangkauan bertambah." },
+      { "kata": "Roaming", "arti": "Perpindahan koneksi perangkat klien secara otomatis dari satu Access Point ke Access Point lain." }
+    ],
+    "video": {
+      "id": "U7W2Qw8NLf8",
+      "judul": "Jaringan Komputer (Pengertian, Topologi, dan Model) | Administrasi Infrastruktur Jaringan (AIJ)"
+    },
+    "simulasi": "modeTopologi",
+    "petunjukSimulasi": "Pilih mode Ad-Hoc, Infrastructure, Repeater, atau Roaming untuk melihat animasi alur paket data pada diagram, lalu jawab tantangannya.",
+    "kuis": [
+      {
+        "tanya": "Dua siswa menghubungkan laptop secara langsung lewat WiFi untuk bertukar file tanpa Access Point. Topologi apakah itu?",
+        "pilihan": [
+          "Infrastructure (ESS)",
+          "Ad-Hoc (IBSS)",
+          "Wireless Controller",
+          "Repeater"
+        ],
+        "benar": 1,
+        "bahas": "Mode Ad-Hoc (IBSS) memungkinkan perangkat berkomunikasi langsung satu sama lain tanpa Access Point."
+      },
+      {
+        "tanya": "Kemampuan HP atau laptop berpindah otomatis dari satu Access Point ke Access Point lain dalam satu ESS saat berjalan disebut apa?",
+        "pilihan": [
+          "Roaming",
+          "Resetting",
+          "Filtering",
+          "Cabling"
+        ],
+        "benar": 0,
+        "bahas": "Roaming adalah proses klien berpindah dari satu Access Point ke Access Point lain dalam satu ESS tanpa putus koneksi."
+      },
+      {
+        "tanya": "Sekolah ingin menyambungkan jaringan LAN Lab A dan Lab B di gedung berbeda tanpa menarik kabel antar gedung. Mode apa yang tepat?",
+        "pilihan": [
+          "Ad-Hoc",
+          "Bluetooth",
+          "Wireless Bridge",
+          "Client tunggal"
+        ],
+        "benar": 2,
+        "bahas": "Wireless Bridge dirancang untuk menghubungkan dua jaringan kabel yang terpisah secara nirkabel."
+      },
+      {
+        "tanya": "Apa kelemahan umum memakai Repeater satu radio dibandingkan sistem Mesh modern?",
+        "pilihan": [
+          "Repeater tidak membutuhkan listrik",
+          "Repeater hanya bekerja pada kabel UTP",
+          "Repeater hanya bisa dipakai oleh printer",
+          "Repeater menurunkan kecepatan efektif karena menerima dan memancar ulang bergantian"
+        ],
+        "benar": 3,
+        "bahas": "Repeater standar membagi waktu untuk menerima sinyal lalu mengirimkannya lagi, sehingga throughput turun signifikan."
+      },
+      {
+        "tanya": "Rumah dua lantai mengalami sinyal lemah di lantai 2. Solusi manakah yang memberi cakupan merata dan roaming paling mulus?",
+        "pilihan": [
+          "Memakai sistem Mesh WiFi atau menambah AP dalam satu ESS",
+          "Mengaktifkan mode pesawat di semua HP",
+          "Mengganti router dengan switch tanpa WiFi",
+          "Mengaktifkan mode Ad-Hoc di setiap perangkat"
+        ],
+        "benar": 0,
+        "bahas": "Mesh WiFi atau gabungan AP dalam ESS memberikan jangkauan merata dan perpindahan sinyal yang mulus."
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "judul": "Antena, Sinyal & Propagasi",
+    "tingkat": "Sedang–Sulit",
+    "ringkasan": "Setelah level ini, kamu bisa membaca nilai dBm dan dBi, membedakan antena omni dan directional, serta memahami redaman dan channel 1, 6, 11.",
+    "materi": [
+      {
+        "sub": "dBm dan Kekuatan Sinyal",
+        "isi": "Kekuatan sinyal WiFi yang diterima perangkat diukur dalam satuan dBm dan bernilai negatif. Semakin mendekati nol (misalnya -45 dBm), sinyal semakin kuat; sedangkan -85 dBm berarti sinyal sangat lemah. Teknisi memakai angka dBm untuk menilai kualitas cakupan jaringan secara akurat."
+      },
+      {
+        "sub": "Gain Antena (dBi), Omni vs Directional",
+        "isi": "Gain antena diukur dalam dBi yang menunjukkan seberapa fokus antena mengarahkan daya sinyal. Antena omnidirectional memancarkan sinyal ke segala arah (360 derajat), cocok diletakkan di tengah ruangan. Antena directional memfokuskan pancaran ke satu arah tertentu sehingga menempuh jarak jauh, cocok untuk antar gedung."
+      },
+      {
+        "sub": "Redaman & Interferensi",
+        "isi": "Saat merambat di udara, sinyal mengalami redaman akibat bertambahnya jarak dan penghalang seperti dinding beton atau kaca berlapis logam. Selain redaman, sinyal juga bisa terganggu interferensi jika ada dua pemancar yang memakai frekuensi berdekatan. Penurunan sinyal total dari pemancar ke penerima diperhitungkan dalam link budget."
+      },
+      {
+        "sub": "Channel 1, 6, 11 pada 2,4 GHz",
+        "isi": "Pada pita 2,4 GHz, saluran (channel) yang berdekatan sebenarnya saling bertumpuk frekuensinya. Jika dua Access Point berdekatan memakai channel 5 dan 6, keduanya akan saling bertabrakan dan melambat. Agar bebas tumpang tindih, gunakan tiga channel non-overlapping yaitu channel 1, 6, dan 11."
+      }
+    ],
+    "istilah": [
+      { "kata": "dBm", "arti": "Satuan kekuatan sinyal radio; nilai lebih dekat ke nol (misal -40 dBm) menandakan sinyal lebih kuat." },
+      { "kata": "dBi", "arti": "Satuan penguatan (gain) antena dalam mengarahkan atau memfokuskan sinyal." },
+      { "kata": "Redaman", "arti": "Melemahnya daya sinyal radio akibat jarak tempuh maupun halangan dinding." },
+      { "kata": "Interferensi", "arti": "Gangguan sinyal akibat tabrakan gelombang dari saluran atau perangkat lain yang bertumpuk." },
+      { "kata": "Channel", "arti": "Pembagian jalur frekuensi di dalam pita WiFi, seperti channel 1, 6, dan 11 pada 2,4 GHz." }
+    ],
+    "video": {
+      "id": "SJuBfUe3JuE",
+      "judul": "Propagasi Gelombang Radio & Teknologi Antena"
+    },
+    "simulasi": "kekuatanSinyal",
+    "petunjukSimulasi": "Atur jarak, jumlah dinding, jenis antena, dan mode channel untuk melihat perubahan animasi gelombang, dBm, serta bentrokan interferensi.",
+    "kuis": [
+      {
+        "tanya": "Dari nilai berikut, manakah yang menunjukkan sinyal WiFi paling kuat?",
+        "pilihan": [
+          "-88 dBm",
+          "-75 dBm",
+          "-45 dBm",
+          "-95 dBm"
+        ],
+        "benar": 2,
+        "bahas": "Pada skala dBm negatif, angka yang paling mendekati 0 adalah sinyal terkuat; -45 dBm jauh lebih kuat daripada -88 dBm."
+      },
+      {
+        "tanya": "Antena jenis apakah yang paling cocok dipasang di tengah aula sekolah untuk melayani siswa ke segala arah?",
+        "pilihan": [
+          "Omnidirectional",
+          "Directional parabola",
+          "Antena Yagi jarak jauh",
+          "Kabel UTP"
+        ],
+        "benar": 0,
+        "bahas": "Antena omnidirectional memancarkan sinyal merata 360 derajat ke segala arah di sekitarnya."
+      },
+      {
+        "tanya": "Pada jaringan WiFi 2,4 GHz, pasangan channel manakah yang tidak saling bertumpuk (non-overlapping)?",
+        "pilihan": [
+          "Channel 1, 2, dan 3",
+          "Channel 4, 5, dan 6",
+          "Channel 8, 9, dan 10",
+          "Channel 1, 6, dan 11"
+        ],
+        "benar": 3,
+        "bahas": "Pada 2,4 GHz, hanya channel 1, 6, dan 11 yang benar-benar terpisah tanpa tumpang tindih."
+      },
+      {
+        "tanya": "Apa yang terjadi pada kekuatan sinyal (dBm) ketika jarak bertambah jauh dan melewati dinding beton?",
+        "pilihan": [
+          "Kekuatan sinyal turun (angka dBm menjadi makin negatif)",
+          "Kekuatan sinyal naik menjadi positif",
+          "Frekuensi WiFi berubah menjadi Bluetooth",
+          "Gain antena otomatis menjadi nol"
+        ],
+        "benar": 0,
+        "bahas": "Jarak dan halangan dinding menyebabkan redaman sehingga daya sinyal yang diterima makin melemah."
+      },
+      {
+        "tanya": "Apa keunggulan utama antena directional dibandingkan omnidirectional?",
+        "pilihan": [
+          "Memancarkan sinyal jarak dekat ke segala arah",
+          "Memfokuskan sinyal ke satu arah tertentu untuk jangkauan lebih jauh",
+          "Menghapus kata sandi WiFi otomatis",
+          "Menambah port LAN pada laptop"
+        ],
+        "benar": 1,
+        "bahas": "Antena directional memusatkan energi gelombang ke satu arah agar dapat menjangkau jarak yang lebih jauh."
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "judul": "Konfigurasi WLAN",
+    "tingkat": "Sulit",
+    "ringkasan": "Setelah level ini, kamu bisa mengatur SSID, channel, lebar channel, DHCP, serta menerapkan langkah dasar konfigurasi AP atau router.",
+    "materi": [
+      {
+        "sub": "SSID (Nama Jaringan)",
+        "isi": "SSID adalah nama pengenal jaringan WiFi yang muncul di layar siswa, misalnya 'Lab-TKJ'. Pemberian nama yang jelas membantu pengguna mengenali jaringan resmi sekolah. Fitur Hide SSID memang menyembunyikan nama dari daftar biasa, namun bukan perlindungan kuat karena sinyal tetap terdeteksi alat pemindai."
+      },
+      {
+        "sub": "Channel & Lebar Channel",
+        "isi": "Saat konfigurasi 2,4 GHz, pilih channel yang tidak bentrok dengan AP tetangga, seperti channel 1, 6, atau 11. Atur lebar channel menjadi 20 MHz di area padat agar tidak memakan ruang channel tetangga. Lebar 40 atau 80 MHz lebih cocok di pita 5 GHz untuk mengejar kecepatan tinggi."
+      },
+      {
+        "sub": "DHCP & IP Access Point",
+        "isi": "Access Point atau router memiliki IP manajemen dan alamat gateway (misalnya 192.168.1.1) untuk mengakses halaman pengaturan di browser. Layanan DHCP bertugas membagikan alamat IP, subnet mask, dan gateway secara otomatis ke setiap perangkat klien. Dengan DHCP aktif, siswa tidak perlu mengetik alamat IP manual."
+      },
+      {
+        "sub": "Langkah Dasar Konfigurasi AP/Router",
+        "isi": "Langkah dasar konfigurasi dimulai dengan login ke IP manajemen router memakai akun admin dan mengganti password bawaan. Selanjutnya atur SSID, pilih mode keamanan WPA2/WPA3 dengan sandi kuat, tentukan channel yang sepi, dan pastikan DHCP aktif. Terakhir, simpan pengaturan dan uji koneksi memakai perangkat klien."
+      }
+    ],
+    "istilah": [
+      { "kata": "SSID", "arti": "Service Set Identifier, yaitu nama jaringan WiFi yang terlihat oleh perangkat klien." },
+      { "kata": "DHCP", "arti": "Dynamic Host Configuration Protocol, layanan pembagi alamat IP otomatis ke perangkat klien." },
+      { "kata": "Channel", "arti": "Saluran frekuensi yang dipilih pada router agar sinyal tidak bertabrakan dengan AP di sekitarnya." },
+      { "kata": "Gateway", "arti": "Alamat IP pintu gerbang (biasanya IP router) yang menghubungkan jaringan lokal ke jaringan luar/internet." },
+      { "kata": "MAC Filtering", "arti": "Pengaturan untuk mengizinkan atau menolak klien berdasarkan alamat fisik kartu jaringan." }
+    ],
+    "video": {
+      "id": "7qZBshzuV8I",
+      "judul": "Konfigurasi WLAN Lengkap untuk Pemula!"
+    },
+    "simulasi": "konfigurasiRouter",
+    "petunjukSimulasi": "Atur parameter router sesuai misi agar tidak bentrok dengan cincin channel tetangga, lalu klik Simpan untuk melihat animasi router restart dan hasilnya.",
+    "kuis": [
+      {
+        "tanya": "Apa fungsi fitur DHCP pada wireless router?",
+        "pilihan": [
+          "Menyembunyikan nama WiFi dari siswa",
+          "Memberikan alamat IP secara otomatis kepada perangkat yang terhubung",
+          "Memperkuat daya pancar antena dua kali lipat",
+          "Mengubah standar 802.11g menjadi 802.11ax"
+        ],
+        "benar": 1,
+        "bahas": "DHCP bertugas membagikan alamat IP, subnet mask, dan gateway secara otomatis kepada setiap klien baru."
+      },
+      {
+        "tanya": "Jika router tetangga di sebelah ruangan memakai channel 6 pada pita 2,4 GHz, channel manakah yang paling aman dipilih?",
+        "pilihan": [
+          "Channel 5",
+          "Channel 6",
+          "Channel 7",
+          "Channel 1 atau Channel 11"
+        ],
+        "benar": 3,
+        "bahas": "Channel 5 dan 7 masih bertumpuk dengan channel 6. Memilih channel 1 atau 11 menghindari interferensi."
+      },
+      {
+        "tanya": "Mengapa fitur Hide SSID tidak cukup untuk mengamankan jaringan WiFi?",
+        "pilihan": [
+          "Karena Hide SSID hanya menyembunyikan nama di tampilan daftar, tidak mengenkripsi koneksi",
+          "Karena Hide SSID membuat router mati total",
+          "Karena Hide SSID otomatis membagikan password",
+          "Karena Hide SSID hanya berlaku di jaringan kabel"
+        ],
+        "benar": 0,
+        "bahas": "Hide SSID tidak menggantikan enkripsi; pengamanan tetap harus memakai WPA2/WPA3 dan kata sandi yang kuat."
+      },
+      {
+        "tanya": "Dalam konfigurasi di area padat perangkat pada pita 2,4 GHz, lebar channel berapakah yang disarankan?",
+        "pilihan": [
+          "20 MHz",
+          "160 MHz",
+          "500 MHz",
+          "1 GHz"
+        ],
+        "benar": 0,
+        "bahas": "Lebar 20 MHz menjaga pemakaian pita tetap sempit sehingga channel 1, 6, dan 11 tidak saling tumpang tindih."
+      },
+      {
+        "tanya": "Alamat IP router (misalnya 192.168.1.1) yang menjadi pintu keluar paket data klien menuju internet disebut apa?",
+        "pilihan": [
+          "SSID",
+          "Bluetooth",
+          "Default Gateway",
+          "MAC Address"
+        ],
+        "benar": 2,
+        "bahas": "Default Gateway adalah alamat IP router yang meneruskan lalu lintas dari jaringan lokal ke luar jaringan."
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "judul": "Keamanan & Troubleshooting Nirkabel",
+    "tingkat": "Sulit",
+    "ringkasan": "Setelah level ini, kamu bisa memilih protokol keamanan WiFi yang tepat, mengenali ancaman umum, dan melakukan troubleshooting koneksi secara bertahap.",
+    "materi": [
+      {
+        "sub": "WEP, WPA, WPA2, WPA3 & WPS",
+        "isi": "Protokol WEP dan WPA generasi awal sudah usang dan rentan dibobol karena enkripsinya lemah. Standar aman yang wajib dipakai saat ini adalah WPA2-AES atau WPA3 yang melindungi pertukaran kunci dengan lebih kuat. Fitur WPS sebaiknya dimatikan di router karena metode PIN berisiko ditebak."
+      },
+      {
+        "sub": "Ancaman Umum Jaringan Nirkabel",
+        "isi": "Jaringan terbuka tanpa enkripsi memungkinkan pihak lain menyadap data yang lewat di udara (eavesdropping). Ancaman lain adalah password lemah serta Rogue AP dan Evil Twin, yaitu pemancar palsu yang meniru SSID resmi agar pengguna keliru terhubung. Selalu pastikan perangkat terhubung ke SSID resmi yang terenkripsi."
+      },
+      {
+        "sub": "Langkah Dasar Troubleshooting",
+        "isi": "Saat perangkat gagal terhubung ke WiFi, periksa berurutan: cek kekuatan sinyal dan jarak ke AP, lalu pastikan kata sandi dan mode keamanan cocok. Selanjutnya cek apakah klien memperoleh IP dari DHCP (IP 169.254.x.x menandakan DHCP gagal). Terakhir, uji koneksi ke gateway router sebelum memeriksa jalur internet."
+      }
+    ],
+    "istilah": [
+      { "kata": "WPA3", "arti": "Protokol keamanan WiFi paling modern yang memberi perlindungan kata sandi dan enkripsi lebih kuat." },
+      { "kata": "Enkripsi", "arti": "Proses mengacak data agar hanya perangkat berwenang dengan kunci yang benar yang bisa membacanya." },
+      { "kata": "Evil Twin", "arti": "Access Point tiruan yang meniru nama SSID WiFi resmi untuk menipu pengguna agar terhubung." },
+      { "kata": "WPS", "arti": "Wi-Fi Protected Setup, fitur sambungan cepat memakai tombol atau PIN yang sebaiknya dinonaktifkan demi keamanan." },
+      { "kata": "Troubleshooting", "arti": "Langkah terstruktur untuk menemukan akar penyebab gangguan jaringan dan memperbaikinya." }
+    ],
+    "video": {
+      "id": "DMWHYquDBzE",
+      "judul": "KEAMANAN SISTEM JARINGAN WIRELESS"
+    },
+    "simulasi": "keamananWifi",
+    "petunjukSimulasi": "Uji enkripsi dan sandi untuk melihat animasi estimasi bobol dan paket tergembok, lalu selesaikan tantangan Evil Twin dan diagnosis gangguan.",
+    "kuis": [
+      {
+        "tanya": "Manakah jenis keamanan WiFi yang sudah usang dan TIDAK boleh lagi dipakai?",
+        "pilihan": [
+          "WPA3-Personal",
+          "WPA2-AES",
+          "WEP",
+          "WPA2/WPA3"
+        ],
+        "benar": 2,
+        "bahas": "WEP memiliki kelemahan kriptografi yang sangat parah sehingga mudah ditembus dan tidak lagi aman."
+      },
+      {
+        "tanya": "Apa yang dimaksud dengan ancaman Evil Twin pada jaringan WiFi?",
+        "pilihan": [
+          "Access Point palsu yang meniru SSID jaringan resmi untuk menipu pengguna",
+          "Dua kabel LAN yang terpasang di switch yang sama",
+          "Router yang memakai dua antena omnidirectional",
+          "Laptop yang menyalakan Bluetooth dan WiFi bersamaan"
+        ],
+        "benar": 0,
+        "bahas": "Evil Twin adalah pemancar tiruan dengan nama SSID sama persis agar korban keliru terhubung ke pemancar palsu."
+      },
+      {
+        "tanya": "Jika laptop terhubung ke WiFi tetapi mendapat IP 169.254.12.5 dan tidak bisa membuka web, apa penyebab utamanya?",
+        "pilihan": [
+          "Layar laptop terlalu terang",
+          "Laptop gagal memperoleh alamat IP dari server DHCP",
+          "Frekuensi 5 GHz terlalu cepat",
+          "Antena laptop terlalu panjang"
+        ],
+        "benar": 1,
+        "bahas": "Rentang IP 169.254.x.x (APIPA) muncul otomatis ketika perangkat gagal mendapatkan IP dari DHCP server."
+      },
+      {
+        "tanya": "Mengapa fitur WPS berbasis PIN disarankan untuk dimatikan pada router sekolah?",
+        "pilihan": [
+          "Karena WPS mematikan seluruh port LAN",
+          "Karena WPS mengubah IP menjadi 192.168.0.1",
+          "Karena WPS hanya bekerja di serat optik",
+          "Karena metode PIN WPS memiliki celah keamanan yang berisiko ditebak"
+        ],
+        "benar": 3,
+        "bahas": "WPS berbasis PIN memiliki kelemahan keamanan pada proses verifikasi PIN-nya sehingga lebih aman dinonaktifkan."
+      },
+      {
+        "tanya": "Manakah kombinasi pengaturan paling aman untuk jaringan WiFi laboratorium sekolah?",
+        "pilihan": [
+          "Terbuka tanpa password dengan Hide SSID aktif",
+          "WEP dengan password 12345678",
+          "WPA3 atau WPA2-AES dengan kata sandi panjang dan unik",
+          "WPA dengan password sama seperti nama SSID"
+        ],
+        "benar": 2,
+        "bahas": "Pengamanan terbaik memakai enkripsi modern (WPA3 atau WPA2-AES) dipadukan dengan kata sandi panjang yang sulit ditebak."
+      },
+      {
+        "tanya": "Sebuah kelas memiliki banyak sekat dinding dan perangkat lama yang hanya mendukung 2,4 GHz. Channel apa yang aman dipakai?",
+        "pilihan": [
+          "Channel 1, 6, atau 11",
+          "Channel 2 dan 3 bersamaan",
+          "Channel 40 MHz di pita 5 GHz",
+          "Tanpa gelombang radio"
+        ],
+        "benar": 0,
+        "bahas": "Pita 2,4 GHz lebih tahan menembus dinding dan aman memakai channel non-overlapping 1, 6, atau 11."
+      },
+      {
+        "tanya": "Saat beberapa Access Point dipasang di satu gedung sekolah dengan SSID sama agar siswa berpindah kelas tanpa putus, mekanisme apa yang bekerja?",
+        "pilihan": [
+          "Ad-Hoc",
+          "Roaming pada topologi ESS",
+          "Eavesdropping",
+          "Kabel crossover"
+        ],
+        "benar": 1,
+        "bahas": "Gabungan beberapa Access Point dengan SSID sama membentuk ESS yang mendukung roaming otomatis."
+      },
+      {
+        "tanya": "Langkah awal yang tepat saat satu laptop tidak bisa terhubung ke WiFi padahal laptop lain di ruangan sama lancar adalah...",
+        "pilihan": [
+          "Langsung mengganti seluruh router sekolah",
+          "Memeriksa apakah WiFi aktif, jarak cukup dekat, dan kata sandi benar",
+          "Memutus listrik gedung sekolah",
+          "Mengubah semua alamat IP siswa menjadi sama"
+        ],
+        "benar": 1,
+        "bahas": "Troubleshooting selalu dimulai dari pengecekan paling sederhana pada sisi perangkat klien yang bermasalah."
+      }
+    ]
+  }
+]

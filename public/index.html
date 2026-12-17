@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NirKabel Quest — Belajar Jaringan Nirkabel</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;700&family=Press+Start+2P&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="layar-loading" class="layar-loading tersembunyi" role="status" aria-live="polite">
+    <img src="img/router.svg" alt="Ikon router pixel" width="64" height="64" class="ikon-pixel denyut-sinyal">
+    <div class="teks-loading">LOADING...<span class="kursor-kedip" aria-hidden="true"></span></div>
+    <div class="bar-loading-luar" aria-hidden="true">
+      <div id="bar-loading-isi" class="bar-loading-isi"></div>
+    </div>
+    <p>Menyiapkan misi jaringan nirkabel...</p>
+  </div>
+
+  <header class="header-utama">
+    <div class="header-isi">
+      <div class="judul-situs">
+        <img src="img/router.svg" alt="Logo NirKabel Quest" width="48" height="48" class="ikon-pixel">
+        <div>
+          <h1>NirKabel Quest</h1>
+          <p class="deskripsi-situs">Media belajar jaringan nirkabel bertahap untuk siswa SMK TKJ lewat simulasi dan kuis.</p>
+        </div>
+      </div>
+
+      <div class="bar-pemain" aria-label="Statistik pemain">
+        <div class="lencana-stat">
+          <img src="img/bintang.svg" alt="Bintang" width="20" height="20" class="ikon-pixel">
+          <span id="stat-bintang">0</span>
+        </div>
+        <div class="lencana-stat">
+          <span>XP:</span>
+          <span id="stat-xp">0</span>
+        </div>
+        <div class="lencana-stat">
+          <span>Progres:</span>
+          <span id="stat-progres">0/8 level</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="wadah">
+    <section class="aksi-beranda" aria-label="Menu utama">
+      <a id="tombol-mulai" href="level.html?id=1" class="tombol">Mulai Belajar</a>
+      <button id="tombol-reset" type="button" class="tombol tombol-sekunder tombol-kecil">Reset Progres</button>
+    </section>
+
+    <section aria-labelledby="judul-peta">
+      <h2 id="judul-peta" class="font-pixel" style="font-size: 0.95rem; margin-bottom: 16px; color: var(--cyan);">
+        PETA LEVEL
+      </h2>
+      <div id="peta-level" class="peta-level">
+        <p>Memuat daftar level...</p>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
